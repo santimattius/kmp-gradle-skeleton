@@ -18,7 +18,7 @@ lifecycle = "2.11.0"
 composeBom = "2026.11.01"
 
 kotlinxCoroutines = "1.11.0"
-ktorVersion = "3.6.1"
+ktorVersion = "3.6.3"
 koin = "4.2.2"
 koinAnnotations = "4.2.2"
 
