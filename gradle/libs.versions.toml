@@ -2,7 +2,7 @@
 agp = "9.5.2"
 kotlin = "2.4.21"
 koinCompilerPlugin = "1.2.3"
-skie = "0.10.16"
+skie = "0.10.17"
 
 android-compileSdk = "37"
 android-minSdk = "24"
